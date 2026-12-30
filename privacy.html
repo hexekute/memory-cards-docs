@@ -20,19 +20,34 @@
 
 <!-- ============ RUSSIAN ============ -->
 <h1>Политика конфиденциальности</h1>
-<p class="muted">Приложение «Memory Cards». Дата вступления в силу: 1 июня 2026 г.</p>
+<p class="muted">Приложение «Memory Cards». Дата вступления в силу: 30 декабря 2026 г.</p>
 
 <p>Мы уважаем вашу конфиденциальность. Эта политика описывает, какие данные обрабатываются при использовании приложения «Memory Cards» (далее — «Приложение») и кто их получает.</p>
 
 <h2>Данные, которые хранятся на устройстве</h2>
-<p>Ваши учебные данные — модули, папки, слова, переводы, статистика обучения и настройки — хранятся <strong>локально на вашем устройстве</strong>. У нас нет собственного сервера и учётных записей: мы как разработчик не получаем и не храним эти данные. Удаление Приложения удаляет все локальные данные.</p>
+<p>Ваши учебные данные — модули, папки, слова, переводы, статистика обучения и настройки — хранятся <strong>локально на вашем устройстве</strong>. Регистрация не нужна. На наш сервер эти данные попадают, только когда вы пользуетесь функциями ИИ или импортом из Google Таблиц по ссылке. Удаление Приложения удаляет все локальные данные.</p>
+
+<h2>Функции искусственного интеллекта</h2>
+<p>ИИ работает не на устройстве. Начиная с версии 1.5.0 Приложение перед первым запросом спрашивает ваше разрешение; без него данные для ИИ не отправляются, а остальные функции работают как обычно. Запрос проходит через наш сервер (Google Cloud) и передаётся:</p>
+<ul>
+  <li><strong>OpenAI</strong> — слова и тексты из карточек, ваши запросы, сообщения чату-помощнику и выбранные вами фото. Чат также получает названия папок и модулей, слова и статистику занятий, если они нужны для ответа. Мы отключаем сохранение запросов в OpenAI для последующего использования; OpenAI может временно хранить их для выявления злоупотреблений. Подробнее: <a href="https://openai.com/policies/privacy-policy/">openai.com/policies/privacy-policy</a>.</li>
+  <li><strong>Google (Gemini API)</strong> — предложения, которые нужно озвучить. Подробнее: <a href="https://ai.google.dev/gemini-api/terms">ai.google.dev/gemini-api/terms</a> и <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</li>
+</ul>
+<p>Имя и адрес почты Приложение в этих запросах не передаёт. Не отправляйте в чат и на фото личные сведения, которыми не хотите делиться.</p>
+
+<h2>Что хранится на нашем сервере</h2>
+<ul>
+  <li><strong>Случайный идентификатор</strong> (Firebase Authentication), баланс токенов, срок подписки и номера обработанных покупок и наград за рекламу — чтобы вести баланс и не начислять токены дважды.</li>
+  <li><strong>Готовый ответ ИИ</strong> — чтобы он не потерялся при обрыве связи. Удаляется, как только Приложение его получит; незабранный ответ удаляется автоматически, обычно в течение двух суток.</li>
+  <li><strong>Журнал запросов к ИИ</strong> — функция, модель, расход токенов, результат и время, без текста запросов и ответов. Хранится около 180 дней.</li>
+</ul>
+<p>Подлинность Приложения проверяют Firebase App Check и Apple App Attest. Чтобы удалить данные с сервера, напишите нам на адрес ниже.</p>
 
 <h2>Сторонние сервисы</h2>
 <p>Для отдельных функций Приложение использует сервисы третьих сторон, которые могут обрабатывать данные согласно собственным политикам:</p>
 <ul>
   <li><strong>Google AdMob</strong> — показ рекламы. Может обрабатывать идентификаторы устройства и данные об использовании для показа рекламы. Приложение использует <strong>неперсонализированную рекламу</strong> и <strong>не отслеживает</strong> вас между приложениями и сайтами. Подробнее: <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>.</li>
-  <li><strong>Google Gemini API</strong> — функции на основе искусственного интеллекта (описания слов, упражнения, проверка грамматики, распознавание слов с фотографии). Введённый вами текст и изображения, выбранные для распознавания, отправляются в Google для генерации результата. Подробнее: <a href="https://ai.google.dev/gemini-api/terms">ai.google.dev/gemini-api/terms</a> и <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</li>
-  <li><strong>Google Sheets</strong> — только при импорте по вашему запросу. Приложение запрашивает доступ к выбранным вами таблицам исключительно для их чтения и переноса слов в Приложение. Мы не сохраняем токены доступа на сервере и не используем доступ для иных целей.</li>
+  <li><strong>Google Sheets</strong> — только при импорте по вашему запросу. Приложение загружает таблицу, открытую по ссылке, через наш сервер; на сервере она не сохраняется. Вход в аккаунт Google не нужен.</li>
   <li><strong>Apple (In-App Purchases)</strong> — покупки и подписка обрабатываются Apple через StoreKit. Платёжные данные обрабатывает Apple; мы их не получаем.</li>
 </ul>
 
@@ -49,19 +64,34 @@
 
 <!-- ============ ENGLISH ============ -->
 <h1 id="en">Privacy Policy</h1>
-<p class="muted">“Memory Cards” app. Effective date: June 1, 2026.</p>
+<p class="muted">“Memory Cards” app. Effective date: December 30, 2026.</p>
 
 <p>We respect your privacy. This policy explains what data is processed when you use the “Memory Cards” app (the “App”) and who receives it.</p>
 
 <h2>Data stored on your device</h2>
-<p>Your learning data — modules, folders, words, translations, study statistics and settings — is stored <strong>locally on your device</strong>. We have no server and no user accounts: we, the developer, do not receive or store this data. Deleting the App removes all local data.</p>
+<p>Your learning data — modules, folders, words, translations, study statistics and settings — is stored <strong>locally on your device</strong>. No registration is required. This data reaches our server only when you use AI features or import from Google Sheets by link. Deleting the App removes all local data.</p>
+
+<h2>AI features</h2>
+<p>AI does not run on your device. Starting with version 1.5.0, the App asks for your permission before the first request; without it no data is sent to AI, and all other features work as usual. A request goes through our server (Google Cloud) and is passed to:</p>
+<ul>
+  <li><strong>OpenAI</strong> — words and texts from your cards, your requests, messages to the chat assistant and the photos you choose. The chat also receives folder and module names, words and study statistics when they are needed for an answer. We turn off storage of requests at OpenAI for later use; OpenAI may keep them temporarily to detect abuse. See <a href="https://openai.com/policies/privacy-policy/">openai.com/policies/privacy-policy</a>.</li>
+  <li><strong>Google (Gemini API)</strong> — sentences to be voiced. See <a href="https://ai.google.dev/gemini-api/terms">ai.google.dev/gemini-api/terms</a> and <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</li>
+</ul>
+<p>The App does not include your name or email address in these requests. Please do not send personal details you do not want to share in the chat or in photos.</p>
+
+<h2>What our server stores</h2>
+<ul>
+  <li><strong>A random identifier</strong> (Firebase Authentication), your token balance, subscription expiry and the numbers of processed purchases and ad rewards — to keep the balance and avoid crediting tokens twice.</li>
+  <li><strong>A finished AI answer</strong> — so that it is not lost if the connection drops. It is deleted as soon as the App receives it; an unclaimed answer is deleted automatically, usually within two days.</li>
+  <li><strong>A log of AI requests</strong> — feature, model, tokens used, outcome and time, without the text of requests or answers. Kept for about 180 days.</li>
+</ul>
+<p>Firebase App Check and Apple App Attest verify that the App is genuine. To have your data deleted from the server, write to us at the address below.</p>
 
 <h2>Third-party services</h2>
 <p>For certain features the App uses third-party services that may process data under their own policies:</p>
 <ul>
   <li><strong>Google AdMob</strong> — to display ads. May process device identifiers and usage data to serve ads. The App uses <strong>non-personalized ads</strong> and does <strong>not track</strong> you across apps and websites. See <a href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</a>.</li>
-  <li><strong>Google Gemini API</strong> — AI features (word descriptions, exercises, grammar check, recognizing words from a photo). Text you enter and images you choose for recognition are sent to Google to generate results. See <a href="https://ai.google.dev/gemini-api/terms">ai.google.dev/gemini-api/terms</a> and <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</li>
-  <li><strong>Google Sheets</strong> — only when you choose to import. The App requests access to the spreadsheets you select, solely to read them and import words. We do not store access tokens on a server or use the access for any other purpose.</li>
+  <li><strong>Google Sheets</strong> — only when you choose to import. The App loads a spreadsheet that is open by link through our server; it is not stored there. No Google account sign-in is needed.</li>
   <li><strong>Apple (In-App Purchases)</strong> — purchases and subscriptions are handled by Apple via StoreKit. Payment data is processed by Apple; we do not receive it.</li>
 </ul>
 
